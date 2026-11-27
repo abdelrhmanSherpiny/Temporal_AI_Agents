@@ -40,20 +40,20 @@ curl -X POST http://localhost:5000/contract-review/start \
   }'
 
   
-curl http://localhost:5000/contract-review/contract-review-e66c2d8e-be77-4bac-8072-cb545d316f10/status
+curl http://localhost:5000/contract-review/contract-review-12acdbde-a527-4d3c-bd4b-dface0f1ab45/status
 
-curl http://localhost:5000/contract-review/contract-review-e66c2d8e-be77-4bac-8072-cb545d316f10/report
+curl http://localhost:5000/contract-review/contract-review-12acdbde-a527-4d3c-bd4b-dface0f1ab45/report
 
 
-curl -X POST http://localhost:5000/contract-review/contract-review-e66c2d8e-be77-4bac-8072-cb545d316f10/assign \
+curl -X POST http://localhost:5000/contract-review/contract-review-12acdbde-a527-4d3c-bd4b-dface0f1ab45/assign \
   -H "Content-Type: application/json" \
-  -d '{"name": "Abu Bakr"}'
+  -d '{"name": "Sherpiny"}'
 
-curl -X POST http://localhost:5000/contract-review/contract-review-e66c2d8e-be77-4bac-8072-cb545d316f10/revise \
+curl -X POST http://localhost:5000/contract-review/contract-review-12acdbde-a527-4d3c-bd4b-dface0f1ab45/revise \
   -H "Content-Type: application/json" \
   -d '{"feedback": "Please write the report in Arabic."}'
 
-curl http://localhost:5000/contract-review/contract-review-e66c2d8e-be77-4bac-8072-cb545d316f10/approve
+curl http://localhost:5000/contract-review/contract-review-12acdbde-a527-4d3c-bd4b-dface0f1ab45/approve
 
 
 """
