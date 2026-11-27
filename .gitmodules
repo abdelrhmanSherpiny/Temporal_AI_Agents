@@ -1,0 +1,3 @@
+[submodule "setup/temporal-server-operations"]
+	path = setup/temporal-server-operations
+	url = https://github.com/temporalio/temporal-server-operations.git
